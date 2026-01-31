@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+
+
+<section class="active" id="page1">
+  <h1>🎂 Happiest Birthday Pessimistic❤️</h1>
+  <h2>Message 1 here </h2>
+  <button onclick="nextPage()">Open it 🎁</button>
+</section>
+
+<section id="page2">
+  <div class="typing" id="letter"></div>
+  <button onclick="nextPage()">Click if you want to see 💕</button>
+</section>
+
+<section id="page3">
+  <h2>
+       Message 2 here❤️
+    <br><br>
+ <b>i know sometimes i made some mistakes , i did something that hurt you and for that I am really SORRY.i hope i will not repeat the things that made you upset</b> 😊
+  </h2>
+  <button onclick="nextPage()">Next😌</button>
+</section>
+
+<section id="page4">
+  <button onclick="reveal()">i am not intrested👀</button>
+  <h2 id="hidden" style="display:none;">
+   Even if you're not intrested, tumhe dekhna hoga huhhh😹
+    <br>
+  </h2>
+  <button onclick="nextPage()">I’m intrested</button>
+</section>
+
+
+<section id="page5">
+  <h1>💝here you go💝</h1>
+  <h2>
+    <p>i really don't know what to say,but i wants to write so much for youuu. you already know i'm not good at explaining what i feel , but still i can't help it okay...uk you are someone i always want to see happy.i pray that all yours wishes come true.</p></h2>
+    <br><br>
+ <button onclick="nextPage()">Final Message for you</button>
+    <br><br>
+</section>
+
+<section id="page6">
+    i hope this year brings you all the happiness and success you truly deserve. You know what hurts me??? when i listen to your problems and still don't have any solution for them 😔 i wish i could do something for you.But i can't.
+    <br>
+    All i can do is pray for your success,your happiness,your mental peace and good health💕
+    And yeah thank you so much 😁 Now you're wondering na for what???
+    <button onclick="nextPage()">Then check it</button>
+  
+</section>
+<section id="page7">
+that moment when you remainded me to drink water.I don't know why , but it makes me so happy you know.and for lip balm😊❤️
+You are really special to me, and i'm greatful for you more than i can explain💌
+
+<h3><i>AGAIN HAPPY BIRTHDAY SUJUUUU🫶 </i></h3>
+</section>
+
+<script>
+  let current = 0;
+  const pages = document.querySelectorAll("section");
+
+  function nextPage() {
+    pages[current].classList.remove("active");
+    current++;
+    pages[current].classList.add("active");
+  }
+
+  const text = `Hey Aloo…
+Happy Birthday to a friend who unknowingly became my happy place.
+u r sry sry uh don't like short forms naa , i will not use short forms today🤷‍♀️ Even on days when my mood is completely spoiled,the moment i talk to you,everything feels lighter.The way you talk to me,the way you treat me,and the way you share even the smallest things with me means so much more than you know.`;
+
+  let i = 0;
+  function typeLetter() {
+    if (i < text.length) {
+      document.getElementById("letter").innerHTML += text.charAt(i);
+      i++;
+      setTimeout(typeLetter, 50);
+    }
+  }
+  typeLetter();
+
+  function reveal() {
+    document.getElementById("hidden").style.display = "block";
+  }
+</script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(120deg, #ff9397, #f8ccc0);
+      color: white;
+      text-align: center;
+      overflow-x: scroll;
+    }
+
+    section {
+      min-height: 100vh;
+      display: none;
+      padding: 40px;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    section.active {
+      display: flex;
+    }
+
+    h1, h2 {
+      animation: fadeIn 2s ease;
+    }
+
+    button {
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      background: #fff;
+      color: #fe5778;
+      font-size: 20px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .typing {
+      max-width: 700px;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .heart {
+      position: fixed;
+      color: rgb(255, 191, 202);
+      font-size: 24px;
+      animation: float 6s infinite;
+    }
+
+    @keyframes float {
+      0% {bottom: 0; opacity: 1;}
+      100% {bottom: 100vh; opacity: 0;}
+    }
+
+    /* 📱 Mobile font-size adjustments only */
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 22px;
+    line-height: 1.5;
+  }
+
+  .typing {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  button {
+    font-size: 18px;
+    padding: 12px 24px;
+  }
+
+  body {
+    font-size: 20px;
+  }
+}
